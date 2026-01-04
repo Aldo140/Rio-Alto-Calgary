@@ -1,0 +1,7 @@
+{
+  "name": "Rio Alto - Authentic Mexican Food",
+  "description": "The official digital home of Rio Alto in High River, AB. Serving authentic Mexican cuisine crafted with local ingredients and traditional techniques.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
